@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Quarterly Earnings — RevealJS Deck</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Reveal.js core CSS + theme -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css" id="theme">
+
+    <!-- Code highlighting theme -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/monokai.css" id="highlight-theme">
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+        <!-- Title -->
+        <section>
+          <h1>Q2 FY2025 Earnings</h1>
+          <p>Prepared by: Technical Consultant</p>
+          <p>Contact: <a href="mailto:24f2005249@ds.study.iitm.ac.in">24f2005249@ds.study.iitm.ac.in</a></p>
+        </section>
+
+        <!-- Markdown slide -->
+        <section data-markdown>
+          <textarea data-template>
+## Executive Highlights (Markdown)
+- Revenue: +12% YoY
+- EPS: ₹18.30
+          </textarea>
+        </section>
+
+        <!-- Animated fragments -->
+        <section>
+          <h2>Segment KPIs</h2>
+          <ul>
+            <li class="fragment fade-in-then-semi-out">Retail Banking: Loan growth +9%</li>
+            <li class="fragment fade-up">Corporate Banking: Fee income +7%</li>
+            <li class="fragment highlight-current-red">Wealth: AUM ₹2.1T</li>
+            <li class="fragment fade-in">Digital payments volume +22%</li>
+          </ul>
+        </section>
+
+        <!-- Code sample -->
+        <section>
+          <h2>Python Example</h2>
+<pre><code class="language-python">
+def npv(rate, cashflows):
+    return sum(cf / (1 + rate)**t for t, cf in enumerate(cashflows))
+
+cashflows = [-1000, 300, 420, 680]
+print("NPV @ 8%:", npv(0.08, cashflows))
+</code></pre>
+        </section>
+
+        <!-- Math -->
+        <section>
+          <h2>Financial Formula</h2>
+          <p>\\( NPV = \\sum_{t=0}^{T} \\frac{C_t}{(1+r)^t} \\)</p>
+        </section>
+
+        <!-- Closing -->
+        <section>
+          <h2>Thank You</h2>
+          <p>Questions?</p>
+          <p>📧 <a href="mailto:24f2005249@ds.study.iitm.ac.in">24f2005249@ds.study.iitm.ac.in</a></p>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/math/math.js"></script>
+
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: true,
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath ],
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js'
+        }
+      });
+    </script>
+  </body>
+</html>
